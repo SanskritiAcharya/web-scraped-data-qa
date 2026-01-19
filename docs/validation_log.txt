@@ -1,0 +1,10 @@
+2026-01-19 18:30:03,302 - INFO - Starting validation of data/raw_jobs.csv
+2026-01-19 18:30:03,305 - INFO - Initial record count: 100
+2026-01-19 18:30:03,309 - INFO - Found 100 descriptions containing 'Location:' string (likely scraping residue). Cleaning...
+2026-01-19 18:30:03,310 - INFO - Validation completed. Cleaned data saved to data/cleaned_jobs.csv
+2026-01-19 18:30:03,310 - INFO - Final record count: 100
+2026-01-19 18:49:34,106 - INFO - Starting validation of data/raw_jobs.csv
+2026-01-19 18:49:34,111 - INFO - Initial record count: 100
+2026-01-19 18:49:34,116 - INFO - Found 100 descriptions containing 'Location:' string (likely scraping residue). Cleaning...
+2026-01-19 18:49:34,118 - INFO - Validation completed. Cleaned data saved to data/cleaned_jobs.csv
+2026-01-19 18:49:34,118 - INFO - Final record count: 100
